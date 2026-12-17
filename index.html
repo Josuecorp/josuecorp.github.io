@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>losvkerexstream Clipper</title>
+<meta name="claude:search" content="Website for a personal desktop tool that turns live stream highlights into short vertical clips with captions and sends them to the owner's TikTok account. Includes the tool description, Terms of Service and Privacy Policy on one page with section links. Clean white page with TikTok pink and cyan accents and a phone mock-up of a clip.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e11);--ink:light-dark(#111114,#f1f1f4);--soft:light-dark(#5b5b66,#a7a7b2);--line:light-dark(#e6e6ec,#26262d);--band:light-dark(#f6f6f9,#16161b);--pink:#fe2c55;--cyan:#25f4ee}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Archivo Black",Inter,sans-serif;line-height:1.05;margin:0 0 12px}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(26px,4vw,34px)}h3{font-size:18px;margin:26px 0 6px}
+a{color:var(--pink)}p,li{max-width:70ch}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;align-items:center;min-height:60px;flex-wrap:wrap}
+nav b{font-family:"Archivo Black",sans-serif;font-weight:400;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--pink)}
+</style>
+<nav><div class="wrap"><b>losvkerexstream Clipper</b><a href="#top">Home</a><a href="#terms">Terms</a><a href="#privacy">Privacy</a></div></nav>
+
+<style>
+.hero{padding:56px 0 64px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:center}
+.lead{font-size:19px;color:var(--soft);margin:0 0 26px}
+.steps{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.steps li{display:flex;gap:14px;align-items:flex-start;background:var(--band);border-radius:14px;padding:14px 16px}
+.steps span{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg);font-weight:700}
+.phone{justify-self:center;width:min(270px,100%);aspect-ratio:9/16;border-radius:34px;background:#111;padding:12px;box-shadow:-6px -6px 0 var(--cyan),6px 6px 0 var(--pink)}
+.screen{height:100%;border-radius:24px;overflow:hidden;display:grid;grid-template-rows:1fr auto 1fr;background:linear-gradient(#2a2a33,#15151b)}
+.head{align-self:end;padding:0 14px 10px;text-align:center;color:#fff;font:15px/1.15 "Archivo Black",sans-serif;text-transform:uppercase}
+.head em{font-style:normal;color:#ffd60a}
+.vid{aspect-ratio:16/10;background:linear-gradient(135deg,#3b2f63,#1f6f7a 60%,#e05a3a)}
+.foot{padding:12px 14px;display:flex;flex-direction:column;gap:10px;align-items:center}
+.sub{color:#fff;font:13px "Archivo Black",sans-serif}.sub em{font-style:normal;color:#ffd60a}
+.btn{margin-top:auto;background:#000;color:#fff;border-radius:10px;padding:8px 14px;font:600 12px Inter,sans-serif;box-shadow:-2px -2px 0 var(--cyan),2px 2px 0 var(--pink)}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.phone{width:220px}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>Live stream highlights, ready for TikTok</h1>
+    <p class="lead">losvkerexstream Clipper is a personal desktop tool. It turns live stream highlights into short vertical clips with captions and sends them to my own TikTok account.</p>
+    <ol class="steps">
+      <li><span>1</span><div><strong>Record.</strong> The tool records a public live stream on my computer.</div></li>
+      <li><span>2</span><div><strong>Pick highlights.</strong> It finds the liveliest moments and builds a 9:16 clip with a headline and captions.</div></li>
+      <li><span>3</span><div><strong>Review and send.</strong> I review each clip and press "Send to TikTok". The video arrives in my TikTok inbox, where I finish and publish it myself.</div></li>
+    </ol>
+  </div>
+  <div class="phone" aria-label="Example of a vertical clip">
+    <div class="screen">
+      <div class="head">Look what <em>happened</em> in the house</div>
+      <div class="vid"></div>
+      <div class="foot"><div class="sub">AND THEN <em>SHE</em> SAID</div><div class="btn">Send to TikTok</div></div>
+    </div>
+  </div>
+</div></header>
+
+<style>
+.doc{padding:56px 0;border-bottom:1px solid var(--line)}
+.doc .wrap{max-width:820px}
+.date{color:var(--soft);font-size:14px;margin:0 0 20px}
+.doc ul{padding-left:20px}
+</style>
+<section class="doc" id="terms"><div class="wrap">
+  <h2>Terms of Service</h2>
+  <p class="date">Last updated: December 16, 2026</p>
+  <p>These terms apply to losvkerexstream Clipper (the "Tool"), a personal desktop application run by the creator of the losvkerexstream clips page. By using the Tool you agree to these terms.</p>
+  <h3>Who can use it</h3>
+  <p>The Tool is for the personal use of its owner. There are no public sign-ups and no paid plans.</p>
+  <h3>What it does</h3>
+  <p>The Tool records public live streams on the owner's computer, creates short vertical clips with a headline and captions, and, only when the owner presses "Send to TikTok", uploads the selected clip to the owner's TikTok account using TikTok's official APIs (Login Kit and Content Posting API).</p>
+  <h3>Content and responsibility</h3>
+  <ul>
+    <li>The owner reviews every clip before it is sent and finishes each post in the TikTok app.</li>
+    <li>The owner is responsible for following TikTok's Terms of Service and Community Guidelines and for respecting the rights of the people and creators who appear in the clips.</li>
+    <li>Clips that contain explicit, violent or private personal content are not posted.</li>
+  </ul>
+  <h3>TikTok</h3>
+  <p>The Tool uses TikTok's APIs but is not affiliated with, endorsed by or sponsored by TikTok. TikTok's own terms apply to anything posted on TikTok.</p>
+  <h3>No warranty</h3>
+  <p>The Tool is provided "as is", without warranties of any kind. It may change or stop working at any time.</p>
+  <h3>Contact</h3>
+  <p>Questions about these terms can be sent as a direct message to the TikTok account connected to the Tool.</p>
+</div></section>
+
+<section class="doc" id="privacy"><div class="wrap">
+  <h2>Privacy Policy</h2>
+  <p class="date">Last updated: December 16, 2026</p>
+  <p>This policy explains what data losvkerexstream Clipper (the "Tool") handles. The Tool runs only on its owner's computer and does not have its own servers or user database.</p>
+  <h3>Data received from TikTok</h3>
+  <ul>
+    <li><strong>Basic profile information</strong> (open ID, display name and avatar), through the user.info.basic scope. It is only used to show which TikTok account is connected.</li>
+    <li><strong>Access and refresh tokens</strong>, used to upload videos when the owner presses "Send to TikTok" (video.upload scope).</li>
+  </ul>
+  <h3>How it is stored</h3>
+  <p>Tokens and profile information are saved only in a file on the owner's computer. They are not sent to any server other than TikTok's.</p>
+  <h3>Sharing</h3>
+  <ul>
+    <li>No data is sold, rented or shared with advertisers.</li>
+    <li>Video files are sent only to TikTok, and only when the owner chooses to.</li>
+    <li>To write headlines and captions, short transcripts of the public live stream's audio may be processed by an AI model, running locally or through an AI provider. No TikTok account data is included.</li>
+  </ul>
+  <h3>Retention and deletion</h3>
+  <p>The owner can delete the stored tokens at any time with "Disconnect TikTok" in the Tool, and can also remove the Tool's access from the connected apps section of their TikTok account settings. Local clips can be deleted from the Tool at any time.</p>
+  <h3>Children</h3>
+  <p>The Tool is not directed to children and does not knowingly collect data from them.</p>
+  <h3>Changes</h3>
+  <p>If this policy changes, the date at the top of this section will be updated.</p>
+  <h3>Contact</h3>
+  <p>Privacy questions can be sent as a direct message to the TikTok account connected to the Tool.</p>
+</div></section>
+
+<style>
+footer{padding:28px 0 40px;color:var(--soft);font-size:14px}
+</style>
+<footer><div class="wrap">© 2026 losvkerexstream Clipper · Not affiliated with TikTok · <a href="#terms">Terms</a> · <a href="#privacy">Privacy</a></div></footer>
+
+</body>
+</html>
